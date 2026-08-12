@@ -31,6 +31,12 @@ categories: [academic]
     margin-bottom: 0.75rem;
     line-height: 1.6;
   }
+  .cv-publication a {
+    color: #007bff;
+  }
+  .cv-publication a:hover {
+    text-decoration: underline;
+  }
 </style>
 
 <div class="cv-section">
@@ -60,6 +66,7 @@ categories: [academic]
 <div class="cv-section">
   <h2>Peer-reviewed Publications</h2>
   <ol style="padding-left: 1.2rem;">
+    <li class="cv-publication"><strong>Ma, L</strong>., Miura, M., Talu, I., & Cross, K. A. (in press). <a href="https://doi.org/10.64898/2026.10.19.26365651" target="_blank" rel="noopener">Sensorimotor cortex activity during cued gait differs in Parkinson's freezers and non-freezers</a>. Preprint: <em>medRxiv</em>, 2026.</li>
     <li class="cv-publication"><strong>Ma, L</strong>., Yosef, B., Talu, I., Batista, D., Jenkens-Drake, E., Suthana, N., & Cross, K. A. (2025). <a href="https://doi.org/10.1038/s41531-025-01017-9" target="_blank" rel="noopener">Effects of virtual reality on spatiotemporal gait parameters and freezing of gait in Parkinson's disease</a>. <em>Npj Parkinson's Disease</em>, 11(1), 148.</li>
     <li class="cv-publication"><strong>Ma, L</strong>., Marshall, P. J., & Wright, W. G. (2023). <a href="https://doi.org/10.1007/s00221-023-06610-z" target="_blank" rel="noopener">The order of attentional focus instructions affects how postural control processes compensate for multisensory mismatch: a crossover study</a>. <em>Exp Brain Res</em>, 241, 1393–1409.</li>
     <li class="cv-publication"><strong>Ma, L</strong>., Marshall, P. J., & Wright, W. G. (2022). <a href="https://doi.org/10.1186/s12984-022-01059-7" target="_blank" rel="noopener">The impact of external and internal focus of attention on visual dependence and EEG alpha oscillations during postural control</a>. <em>J Neuroeng Rehabil</em>, 19(1), 81.</li>
@@ -165,7 +172,7 @@ categories: [academic]
 <div class="cv-section">
   <h2>Honors and Awards</h2>
   <div class="cv-item">
-    <span class="cv-date">2025</span> <em>NIH Loan Repayment Program Award (renewal),</em> National Institutes of Health
+    <span class="cv-date">2025, 2026</span> <em>NIH Loan Repayment Program Award (renewal),</em> National Institutes of Health
   </div>
   <div class="cv-item">
     <span class="cv-date">2024</span> <em>NIH T32 Fellowship, Training Program in NeuroTechnology Translation,</em> UCLA
